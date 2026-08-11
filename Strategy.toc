@@ -2,7 +2,7 @@
 ## Title: Strategy
 ## Author: Jason Falk
 ## Notes: Tank strategy assistant - click buttons or use keybinds to announce encounter strategies
-## Version: 0.1.6-alpha
+## Version: 0.1.7-alpha
 ## SavedVariables: StrategyDB
 ## X-License: GPL-3.0
 ## OptionalDeps: Plater
