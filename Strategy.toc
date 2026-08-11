@@ -1,4 +1,4 @@
-## Interface: 120005, 120001
+## Interface: 120100
 ## Title: Strategy
 ## Author: Jason Falk
 ## Notes: Tank strategy assistant - click buttons or use keybinds to announce encounter strategies
